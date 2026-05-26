@@ -1,0 +1,153 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: azure;
+}
+
+/* Questão 1/2 */
+header ul{
+    display: flex;
+    list-style: none;
+}
+
+header ul a{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: royalblue;
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+    flex-grow: 1;
+    transition: background .50s, frex-grow .50s;
+}
+
+header ul a:hover{
+    flex-grow: 2;
+    background-color: dodgerblue;
+    color: white;
+}
+
+header ul a li:hover{
+    color: white;
+}
+
+/* Questão 3 */
+dl{
+    cursor: pointer;
+}
+
+dl details{
+    background-color: white;
+    padding: 10px;
+    margin: 10px 20px;
+    border: 2px solid lightslategray;
+    border-radius: 30px;
+}
+
+dl details summary{
+    padding: 20px 0;
+    color: royalblue;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+dl details dt{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+dl details dd{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* Questão 4 */
+table{
+    justify-self: center;
+    margin: 30px 10px;
+}
+
+table, table th, table td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px 20px;
+}
+
+tbody tr{
+    background-color: white;
+}
+
+tbody tr:nth-child(even){
+    background-color: lightgray;
+}
+
+.topic{
+    background-color: royalblue;
+    color: white;
+}
+
+.lvl{
+    background-color: dodgerblue;
+    color: white;
+}
+
+tbody td:hover{
+    cursor: pointer;
+    background-color: royalblue;
+    color: white;
+    border: 2px solid black;
+}
+
+tbody th:hover{
+    cursor: pointer;
+    background-color: royalblue;
+    color: white;
+    border: 2px solid black;
+}
+
+/* Questão 5 */
+#cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 1 1 148px;
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+    color: royalblue;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+
+/* Questão 6 */
+#info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 10px 480px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 30px;
+    margin-bottom: 50px;
+}
+
+#info input{
+    padding: 10px;
+    margin-bottom: 20px;
+}

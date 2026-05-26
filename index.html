@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>AquaDive</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/material-symbols.css">
+</head>
+
+<body>
+    <!-- Questão 1/2 -->
+    <header id="start" name="start">
+        <ul>
+            <a href="#start"><li>Início</li></a>
+            <a href="#classes"><li>Cursos</li></a>
+            <a href="#pct"><li>Expedições</li></a>
+            <a href="#equip"><li>Equipamentos</li></a>
+            <a href="#info"><li>Contato</li></a>
+        </ul>
+    </header>
+
+    <!-- Questão 5 -->
+     <div id="cards">
+        <div class="card">
+            <span class="icon">scuba_diving</span>
+            <h4>Mergulhar</h4>
+            <p>Seguro e Prático</p>
+        </div>
+
+        <div class="card">
+            <span class="icon">water</span>
+            <h4>Águas</h4>
+            <p>Melhores lugares para mergulhar</p>
+        </div>
+
+        <div class="card">
+            <span class="icon">pool</span>
+            <h4>Treinos</h4>
+            <p>Ensino básico antes de tudo</p>
+        </div>
+     </div>
+
+    <!-- Questão 3 -->
+    <dl id="equip" name="equip">
+        <details>
+            <summary>Quais são os requistos para começar</summary>
+            <dt>Eae</dt>
+            <dd>Opa</dd>
+        </details>
+
+        <details>
+            <summary>Os equipamentos estão inclusos no curso?</summary>
+            <dt>Equipamento básico</dt>
+            <dd>Máscara, snorkel, nadadeiras e colete equilibrador são fornecidos</dd>
+            <dt>Cilindro e regulador</dt>
+            <dd>Inclusos surante todas as aulas práticas</dd>
+            <dt>Equipamento pessoal</dt>
+            <dd>Recomendamos roupa neoprene própria após a certificação</dd>
+        </details>
+
+        <details>
+            <summary>Onde acontecem as expedições?</summary>
+            <dt>Cumbuco</dt>
+            <dd>Praia tranquila ideal para iniciantes, com águas calmas e claras</dd>
+            <dt>Pecém</dt>
+            <dd>Naufrágios e recifes para mergulhadores avançados</dd>
+            <dt>Fernando de Noronha</dt>
+            <dd>Expedições especiais com saídas mensais para mergulhadores certificados</dd>
+        </details>
+    </dl>
+
+    <!-- Questão 4 -->
+     <table id="pct" name="pct">
+        <thead>
+            <tr>
+                <th rowspan="2" class="topic">Recurso</th>
+                <th colspan="2" class="topic">Águas Rasas</th>
+                <th colspan="2" class="topic">Águas Profundas</th>
+            </tr>
+            <tr>
+                <th class="lvl">Iniciante</th>
+                <th class="lvl">Avançado</th>
+                <th class="lvl">Avançado</th>
+                <th class="lvl">Profissional</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>Mergulhos Inclusos</th>
+                <td>2</td>
+                <td>4</td>
+                <td>6</td>
+                <td>Ilimitado</td>
+            </tr>
+            <tr>
+                <th>Equipamento Incluso</th>
+                <td>Não</td>
+                <td>Sim</td>
+                <td>Sim</td>
+                <td>Sim</td>
+            </tr>
+            <tr>
+                <th>Certificação</th>
+                <td>-</td>
+                <td>Nacional</td>
+                <td>Internacional</td>
+                <td>Instrutor</td>
+            </tr>
+            <tr>
+                <th>Investimento</th>
+                <td>R$ 350</td>
+                <td>R$ 680</td>
+                <td>R$ 1.500</td>
+                <td>R$ 3.200</td>
+            </tr>
+        </tbody>
+     </table>
+
+     <!-- Questão 6 -->
+      <form id="info" name="info" action="" oninput="sNome.value = nome.value+' '+sobrenome.value">
+        <label for="nome">Nome</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+        <label for="sobrenome">Sobrenome</label>
+        <input type="text" name="sobrenome" id="sobrenome" placeholder="Digite seu sobrenome">
+        <label for="sNome">Resultado</label>
+        <output id="sNome" name="sNome" for="nome sobrenome"></output>
+      </form>
+</body>
+
+</html>
